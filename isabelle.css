@@ -1,0 +1,113 @@
+@charset "utf-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 20px;
+    padding: 0;
+}
+
+.Af {
+    display: flex;
+    flex-direction: column; /* aligne à la suite sur mobile par défaut */
+}
+
+.affiche {
+    position: relative; /* Conteneur de référence pour les cercles */
+    width: 100%;
+    max-width: 900px;
+}
+
+.affiche img {
+    width: 100%;
+    height: auto; /* Garde les proportions */
+    display: block;
+}
+
+.cercle {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: yellow;
+    border-radius: 50%;
+   
+    cursor: pointer;
+}
+
+/* Positions en pourcentage pour s'adapter à toutes les tailles */
+.typographie {
+    top: 3%;
+    left: 25%;
+}
+
+.couleur {
+    top: 35%;
+    left: 60%;
+}
+
+.composition {
+    top: 46%;
+    left: 10%;
+}
+
+.mains {
+    top: 85%;
+    left: 55%;
+}
+
+.information {
+    padding: 30px;
+    background: aquamarine;
+    min-height: 200px;
+}
+
+.texte {
+    display: none;
+}
+
+.texte:target {
+    display: block;
+}
+
+.base {
+    display: block;
+}
+
+h2 {
+    font-family: Baskerville, "Palatino Linotype", serif;
+    font-size: 1.4rem;
+}
+
+p {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* --- Version desktop (écrans larges) --- */
+@media (min-width: 768px) {
+    body {
+        margin: 50px;
+    }
+    
+    .Af {
+        flex-direction: row; /* Côte à côte sur grand écran */
+    }
+    
+    .affiche {
+        flex-shrink: 0;
+        width: 60%;
+    }
+    
+    .information {
+        padding: 50px;
+        flex: 1;
+    }
+    
+    .cercle {
+        width: 25px;
+        height: 25px;
+    }
+}
